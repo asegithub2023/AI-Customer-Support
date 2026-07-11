@@ -1,0 +1,55 @@
+.container {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.card {
+  border: 1px solid #dcdcdc;
+  border-radius: 10px;
+  padding: 16px;
+  margin-top: 16px;
+  background: #fff;
+}
+
+.card h2 {
+  margin-top: 0;
+}
+
+.card input,
+.card textarea {
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 8px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.row {
+  margin-top: 12px;
+  display: flex;
+  gap: 8px;
+}
+
+.muted {
+  color: #666;
+}
+
+pre {
+  white-space: pre-wrap;
+  word-break: break-word;
+  background: #f6f7f9;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.sources {
+  margin: 8px 0 0;
+  padding-left: 18px;
+}
+
+.sources li {
+  margin-bottom: 6px;
+}
